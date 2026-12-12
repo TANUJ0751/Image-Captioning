@@ -8,6 +8,8 @@ from tensorflow.keras.models import Model
 from PIL import Image
 import numpy as np
 
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
+
 # Load VGG16 model for feature extraction
 base_model = VGG16()
 model = Model(inputs=base_model.inputs, outputs=base_model.layers[-2].output)
