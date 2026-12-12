@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title description" color="#F8F9FF">
+<title id="title">Image Captioning</title>
+<desc id="description">How an image becomes a sentence. · VGG16 · Keras · Streamlit</desc>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="#191D33" opacity="1"/>
+<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2=".34"><stop stop-color="#191D33"/><stop offset="1" stop-color="#20383d"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="url(#wash)" opacity="1"/>
+<circle cx="51" cy="45" r="5" stroke="#F49D99" fill="#F49D99" stroke-width="1"/>
+<circle cx="70" cy="45" r="5" stroke="#F6D96D" fill="#F6D96D" stroke-width="1"/>
+<circle cx="89" cy="45" r="5" stroke="#8BE6CC" fill="#8BE6CC" stroke-width="1"/>
+<text x="117" y="52" font-family="monospace" font-size="20" font-weight="500" fill="#B1F590" text-anchor="start">&gt; decoder_trace</text>
+<defs><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#B1F590" opacity=".25"/></pattern></defs><rect x="624" y="27" width="303" height="222" rx="12" fill="url(#grid)" opacity="1"/>
+<path d="M40 73H580" stroke="#B1F590" stroke-width="1" opacity="0.38" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="139" font-family="monospace" font-size="54" font-weight="700" fill="#F8F9FF" text-anchor="start">Image Captioning</text>
+<text x="40" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#DFECF1" text-anchor="start">How an image becomes a sentence.</text>
+<rect x="40" y="207" width="87.0" height="39" rx="3" fill="#B1F590" opacity="0.13"/>
+<text x="83.5" y="233" font-family="monospace" font-size="19" font-weight="500" fill="#B1F590" text-anchor="middle">VGG16</text>
+<rect x="137.0" y="207" width="87.0" height="39" rx="3" fill="#B1F590" opacity="0.13"/>
+<text x="180.5" y="233" font-family="monospace" font-size="19" font-weight="500" fill="#B1F590" text-anchor="middle">Keras</text>
+<rect x="234.0" y="207" width="134.2" height="39" rx="3" fill="#B1F590" opacity="0.13"/>
+<text x="301.1" y="233" font-family="monospace" font-size="19" font-weight="500" fill="#B1F590" text-anchor="middle">Streamlit</text>
+<g transform="translate(650 56) scale(0.99)">
+<g opacity=".17"><rect x="16" y="18" width="186" height="115" rx="7" fill="#B1F590" opacity="0.11"/>
+<rect x="16" y="18" width="186" height="115" rx="7" fill="none" stroke="#B1F590" stroke-width="2"/>
+<circle cx="57" cy="51" r="13" stroke="#B1F590" fill="#191D33" stroke-width="3"/>
+<path d="M18 104L72 68L107 94L138 53L198 108" stroke="#B1F590" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80" y="109" width="168" height="58" rx="8" fill="#191D33" opacity="1"/>
+<rect x="80" y="109" width="168" height="58" rx="7" fill="#B1F590" opacity="0.11"/>
+<rect x="80" y="109" width="168" height="58" rx="7" fill="none" stroke="#B1F590" stroke-width="2"/>
+<rect x="95" y="130" width="36" height="13" rx="3" fill="#F8F9FF" opacity="0.85"/>
+<rect x="141" y="130" width="36" height="13" rx="3" fill="#F8F9FF" opacity="0.63"/>
+<rect x="187" y="130" width="36" height="13" rx="3" fill="#F8F9FF" opacity="0.41"/>
+</g></g>
+<g transform="translate(646 49) scale(0.99)">
+<rect x="16" y="18" width="186" height="115" rx="7" fill="#B1F590" opacity="0.11"/>
+<rect x="16" y="18" width="186" height="115" rx="7" fill="none" stroke="#B1F590" stroke-width="2"/>
+<circle cx="57" cy="51" r="13" stroke="#B1F590" fill="#191D33" stroke-width="3"/>
+<path d="M18 104L72 68L107 94L138 53L198 108" stroke="#B1F590" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80" y="109" width="168" height="58" rx="8" fill="#191D33" opacity="1"/>
+<rect x="80" y="109" width="168" height="58" rx="7" fill="#B1F590" opacity="0.11"/>
+<rect x="80" y="109" width="168" height="58" rx="7" fill="none" stroke="#B1F590" stroke-width="2"/>
+<rect x="95" y="130" width="36" height="13" rx="3" fill="#F8F9FF" opacity="0.85"/>
+<rect x="141" y="130" width="36" height="13" rx="3" fill="#F8F9FF" opacity="0.63"/>
+<rect x="187" y="130" width="36" height="13" rx="3" fill="#F8F9FF" opacity="0.41"/>
+</g>
+</svg>
